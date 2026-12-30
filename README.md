@@ -8,7 +8,7 @@ A responsive business landing page for Kesar Bakes built with HTML5, CSS Grid/Fl
 ## Screenshots
 
 ### Laptop View
-![Laptop View](images/laptop-view.png)
+![Laptop View](images/laptop.png.png)
 
 ### Phone View
-![Phone View](images/phone-view.png)
+![Phone View](images/phone.png.png)
