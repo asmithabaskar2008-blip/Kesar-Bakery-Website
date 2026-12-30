@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kesar Bakes | Artisanal Home Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Hero Section -->
+  <header class="hero">
+    <nav class="navbar">
+      <h1 class="logo">Kesar Bakes</h1>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#enquiry" class="btn-small">Order Now</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <h2>Freshly Baked Happiness, Straight From Our Home Oven</h2>
+      <p>Handcrafted cakes, saffron-infused treats, and custom celebration bakes made with pure ingredients.</p>
+      <a href="#enquiry" class="btn-primary">Place an Order Enquiry</a>
+    </div>
+  </header>
+
+  <!-- Special Offer Banner -->
+  <section class="offer-banner">
+    <p>🎉 <strong>Weekend Special:</strong> Get 15% off on all custom celebration cakes ordered 48 hours in advance!</p>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="container">
+    <h2 class="section-title">Our Signature Menu</h2>
+    <div class="grid-3">
+      <article class="card">
+        <img src="images/belgium.jpg.jpg" alt="Rich dark chocolate truffle cake slice">
+        <div class="card-body">
+          <h3>Belgian Chocolate Truffle</h3>
+          <p>Moist dark chocolate sponge layered with silky ganache.</p>
+          <span class="price">₹850 / 500g</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/kesar.jpg.jpg" alt="Saffron and pistachio infused tea cake">
+        <div class="card-body">
+          <h3>Kesar Pista Tea Cake</h3>
+          <p>Aromatic Kashmiri saffron cake topped with roasted pistachios.</p>
+          <span class="price">₹600 / Loaf</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/cupcake.jpg.jpg" alt="Assorted box of vanilla and berry cupcakes">
+        <div class="card-body">
+          <h3>Berry Vanilla Cupcakes</h3>
+          <p>Box of 6 fluffy vanilla bean cupcakes with fresh berry buttercream.</p>
+          <span class="price">₹480 / Box of 6</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section id="why-us" class="bg-light">
+    <div class="container">
+      <h2 class="section-title">Why Choose Kesar Bakes?</h2>
+      <div class="grid-3">
+        <div class="feature-box">
+          <h3>🌿 100% Preservative-Free</h3>
+          <p>Baked fresh to order using real butter, organic flour, and zero artificial mixes.</p>
+        </div>
+        <div class="feature-box">
+          <h3>🎂 Custom Designs</h3>
+          <p>Personalized themes, eggless options, and custom flavors tailored for your event.</p>
+        </div>
+        <div class="feature-box">
+          <h3>🚚 Safe Local Delivery</h3>
+          <p>Carefully packaged and delivered right to your doorstep on time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section id="reviews" class="container">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="grid-2">
+      <blockquote class="review-card">
+        <p>"The Kesar Pista cake was the highlight of our Diwali dinner! Not overly sweet and super fresh."</p>
+        <footer>— Priya S.</footer>
+      </blockquote>
+      <blockquote class="review-card">
+        <p>"Ordered a custom chocolate cake for my daughter's birthday. Looked stunning and tasted incredible."</p>
+        <footer>— Rohan M.</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Order Enquiry Form -->
+  <section id="enquiry" class="bg-light">
+    <div class="container form-container">
+      <h2 class="section-title">Order Enquiry</h2>
+      <form id="orderForm" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required placeholder="Enter your name">
+          <small class="error-msg" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp Number *</label>
+          <input type="tel" id="phone" name="phone" required placeholder="e.g., 9876543210">
+          <small class="error-msg" id="phoneError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="item">Select Item *</label>
+          <select id="item" name="item" required>
+            <option value="">-- Choose a treat --</option>
+            <option value="chocolate">Belgian Chocolate Truffle</option>
+            <option value="kesar">Kesar Pista Tea Cake</option>
+            <option value="cupcakes">Berry Vanilla Cupcakes</option>
+            <option value="custom">Custom Celebration Cake</option>
+          </select>
+          <small class="error-msg" id="itemError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="details">Delivery Date & Custom Notes *</label>
+          <textarea id="details" name="details" rows="4" required placeholder="Mention date, weight, eggless preference, or message on cake..."></textarea>
+          <small class="error-msg" id="detailsError"></small>
+        </div>
+
+        <button type="submit" class="btn-primary">Send Enquiry</button>
+        <p id="formSuccess" class="success-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Kesar Bakes Home Bakery. All rights reserved.</p>
+    <p>Open Tue–Sun: 10:00 AM – 7:00 PM | Pickup & Local Delivery</p>
+  </footer>
+
+  <!-- Simple Form Validation Script -->
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      let isValid = true;
+
+      // Clear previous errors
+      document.querySelectorAll('.error-msg').forEach(el => el.textContent = '');
+      document.getElementById('formSuccess').textContent = '';
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const item = document.getElementById('item').value;
+      const details = document.getElementById('details').value.trim();
+
+      if (name.length < 2) {
+        document.getElementById('nameError').textContent = 'Please enter your full name.';
+        isValid = false;
+      }
+      if (!/^\d{10}$/.test(phone)) {
+        document.getElementById('phoneError').textContent = 'Please enter a valid 10-digit phone number.';
+        isValid = false;
+      }
+      if (!item) {
+        document.getElementById('itemError').textContent = 'Please select an item from the menu.';
+        isValid = false;
+      }
+      if (details.length < 5) {
+        document.getElementById('detailsError').textContent = 'Please provide your preferred date or order details.';
+        isValid = false;
+      }
+
+      if (isValid) {
+        document.getElementById('formSuccess').textContent = 'Thank you! Your order enquiry has been received. We will contact you shortly.';
+        this.reset();
+      }
+    });
+  </script>
+</body>
+</html>
